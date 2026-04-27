@@ -1,0 +1,18 @@
+.footer{background:#060f1a;border-top:1px solid rgba(90,163,217,0.15);padding-top:4rem;}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1.5fr;gap:3rem;padding-bottom:3rem;}
+.footer-logo{display:flex;align-items:center;gap:0.75rem;margin-bottom:1rem;}
+.footer-logo-icon{width:40px;height:40px;background:linear-gradient(135deg,#2a5f8f,#5ba3d9);border-radius:6px;display:flex;align-items:center;justify-content:center;font-family:'Rajdhani',sans-serif;font-weight:700;font-size:0.8rem;color:white;flex-shrink:0;}
+.footer-logo-main{font-family:'Rajdhani',sans-serif;font-weight:700;font-size:0.95rem;color:#fff;letter-spacing:0.08em;}
+.footer-logo-sub{font-size:0.72rem;color:#5ba3d9;font-weight:300;}
+.footer-desc{color:#5f8aa8;font-size:0.9rem;line-height:1.7;margin-bottom:1.25rem;}
+.footer-whatsapp{display:inline-block;background:rgba(37,211,102,0.1);border:1px solid rgba(37,211,102,0.3);color:#25D366;padding:0.5rem 1rem;border-radius:6px;font-size:0.85rem;transition:background 0.2s;}
+.footer-whatsapp:hover{background:rgba(37,211,102,0.2);}
+.footer-links h4,.footer-contact h4{font-family:'Rajdhani',sans-serif;font-size:1.1rem;font-weight:700;color:#fff;margin-bottom:1.25rem;text-transform:uppercase;letter-spacing:0.1em;}
+.footer-links ul{list-style:none;display:flex;flex-direction:column;gap:0.6rem;}
+.footer-links ul a{color:#5f8aa8;font-size:0.9rem;transition:color 0.2s;}.footer-links ul a:hover{color:#7ec8f0;}
+.footer-contact p{color:#5f8aa8;font-size:0.88rem;margin-bottom:0.6rem;line-height:1.5;}
+.cert-badge{margin-top:1.25rem;display:inline-block;background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.3);color:#c9a84c;padding:0.4rem 0.9rem;border-radius:4px;font-size:0.78rem;font-weight:600;letter-spacing:0.05em;}
+.footer-bottom{border-top:1px solid rgba(90,163,217,0.1);padding:1.5rem 0;}
+.footer-bottom-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;}
+.footer-bottom p{font-size:0.82rem;color:#3d5f7a;}
+@media(max-width:768px){.footer-grid{grid-template-columns:1fr;gap:2rem;}.footer-bottom-inner{flex-direction:column;text-align:center;}}

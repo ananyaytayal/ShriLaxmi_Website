@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+:root{--navy:#0d1f35;--navy-mid:#1a3a5c;--steel:#2a5f8f;--steel-light:#4a8ab5;--accent:#5ba3d9;--accent-bright:#7ec8f0;--white:#ffffff;--off-white:#e8f0f7;--text-muted:#8fb3cc;--gold:#c9a84c;}
+*{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;background:var(--navy);color:var(--white);overflow-x:hidden;}
+h1,h2,h3,h4{font-family:'Rajdhani',sans-serif;letter-spacing:0.02em;}
+a{text-decoration:none;color:inherit;}
+.section-title{font-size:clamp(2rem,5vw,3.5rem);font-weight:700;color:var(--white);margin-bottom:0.5rem;}
+.section-subtitle{color:var(--text-muted);font-size:1rem;margin-bottom:3rem;font-weight:300;}
+.accent-line{width:60px;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent-bright));margin-bottom:1.5rem;border-radius:2px;}
+.btn-primary{display:inline-flex;align-items:center;gap:0.5rem;background:linear-gradient(135deg,var(--steel),var(--accent));color:white;padding:0.85rem 2rem;border-radius:4px;font-family:'Rajdhani',sans-serif;font-size:1.1rem;font-weight:600;letter-spacing:0.05em;border:none;cursor:pointer;transition:all 0.3s ease;text-transform:uppercase;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(90,163,217,0.4);}
+.btn-outline{display:inline-flex;align-items:center;gap:0.5rem;background:transparent;color:var(--accent-bright);padding:0.85rem 2rem;border-radius:4px;font-family:'Rajdhani',sans-serif;font-size:1.1rem;font-weight:600;letter-spacing:0.05em;border:1.5px solid var(--accent);cursor:pointer;transition:all 0.3s ease;text-transform:uppercase;}
+.btn-outline:hover{background:rgba(90,163,217,0.1);transform:translateY(-2px);}
+section{padding:5rem 0;}.container{max-width:1200px;margin:0 auto;padding:0 2rem;}
+::-webkit-scrollbar{width:6px;}::-webkit-scrollbar-track{background:var(--navy);}::-webkit-scrollbar-thumb{background:var(--steel);border-radius:3px;}
+.whatsapp-float{position:fixed;bottom:2rem;right:2rem;z-index:9999;background:#25D366;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.4);transition:transform 0.3s ease;}
+.whatsapp-float:hover{transform:scale(1.1);}.whatsapp-float svg{width:28px;height:28px;fill:white;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}.fade-up{animation:fadeUp 0.7s ease forwards;}
